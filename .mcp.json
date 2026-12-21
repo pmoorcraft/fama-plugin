@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "fama": { "type": "http", "url": "https://www.tryfama.com/api/mcp" }
+  }
+}
