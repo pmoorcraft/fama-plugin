@@ -17,6 +17,16 @@ Fama never sends or spends on its own. Pitches go out only after you approve the
 
 You need a Fama workspace: sign up at https://www.tryfama.com.
 
+## Contact data and opt-outs
+
+**Where contact details come from.** `find_contacts` returns the name, role and work email address of people who run or edit the sites in your campaign. The sources are the site's own public pages, article bylines, your connected inbox, and [Hunter](https://hunter.io).
+
+**Why Fama may hold them.** Legitimate interests under GDPR Article 6(1)(f): contacting people in their professional role about content and links on the site they run.
+
+**How a listed person is removed.** They email pedro@yieldcraft.com. Fama deletes their details from every customer's campaigns and blocks the address, so it is not found or emailed again.
+
+**How opt-outs are honoured.** Every outreach email says how to opt out: reply "no" or "unsubscribe", or use the mail app's unsubscribe button. Contacts who opt out are skipped in every campaign, for every Fama customer.
+
 ## Links
 
 - Documentation: https://www.tryfama.com/mcp
